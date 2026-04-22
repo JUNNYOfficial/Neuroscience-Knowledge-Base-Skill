@@ -1,0 +1,26 @@
+# Files to exclude when packaging the .skill file
+# The .skill file is a zip archive of the neuroscience-kb/ directory
+# This file ensures only the skill content is packaged
+
+# Documentation (not needed inside the skill package)
+README.md
+CHANGELOG.md
+CONTRIBUTING.md
+examples.md
+LICENSE
+
+# Git
+.git/
+.gitignore
+
+# macOS
+.DS_Store
+
+# Source data (not part of the skill)
+1.0-Kimi-2.6 整合数据库 /
+1.1-Kimi-2.6 整合数据库/
+*.zip
+
+# Build artifacts
+__pycache__/
+*.pyc

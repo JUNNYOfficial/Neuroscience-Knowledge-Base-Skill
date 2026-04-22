@@ -1,44 +1,76 @@
 ---
 name: neuroscience-kb
-description: Comprehensive neuroscience domain knowledge base for AI agents and LLM training. Use when the user asks about neuroscience, neurobiology, brain science, neural mechanisms, cognitive neuroscience, neurodegenerative diseases, mental disorders, neuroimaging, synaptic plasticity, neural development, or any topic related to the nervous system. Also use when the user needs to generate, analyze, or reason about neuroscience content, write neuroscience papers, design neuroscience experiments, or compare neuroscientific concepts. Covers molecular to systems neuroscience, computational neuroscience, clinical applications, and research methods.
+description: >
+  Comprehensive neuroscience domain knowledge base for AI agents and LLM training.
+  Use when the user asks about neuroscience, neurobiology, brain science, neural mechanisms,
+  cognitive neuroscience, neurodegenerative diseases, mental disorders, neuroimaging,
+  synaptic plasticity, neural development, or any topic related to the nervous system.
+  Also use when the user needs to generate, analyze, or reason about neuroscience content,
+  write neuroscience papers, design neuroscience experiments, compare neuroscientific concepts,
+  or explore brain-inspired AI.
+  Covers molecular to systems neuroscience, computational neuroscience, clinical applications,
+  and research methods.
+  Triggers on keywords including but not limited to:
+  neuron, synapse, action potential, LTP, LTD, STDP, hippocampus, amygdala, cortex,
+  fMRI, EEG, optogenetics, dopamine, serotonin, glutamate, GABA, Alzheimer, Parkinson,
+  schizophrenia, depression, autism, BCI, predictive coding, free energy principle,
+  spiking neural network, neuromorphic.
 ---
 
 # Neuroscience Knowledge Base
 
 A structured, multi-scale knowledge base for neuroscience reasoning and content generation.
 
-## Knowledge Organization
+## Quick Start for Agents
 
-Content is organized by 15 domains in `references/`. Load only the files relevant to the current query.
+When a neuroscience query arrives:
 
-| File | Domain | When to Load |
-|------|--------|-------------|
-| `references/01-overview.md` | Neuroscience Overview & Core Paradigms | General introductions, history, interdisciplinary scope |
-| `references/02-cellular.md` | Cellular & Molecular Basis | Neurons, glia, synapses, neurotransmitters, ion channels |
-| `references/03-electrophysiology.md` | Electrophysiology & Signal Processing | Action potentials, Hodgkin-Huxley, LTP/LTD, STDP |
-| `references/04-sensory.md` | Sensory Systems & Perception | Vision, audition, somatosensation, multisensory integration |
-| `references/05-motor.md` | Motor Systems | Motor cortex, cerebellum, basal ganglia, BCI |
-| `references/06-learning-memory.md` | Learning & Memory | Hippocampus, engrams, consolidation, working memory |
-| `references/07-emotion-reward.md` | Emotion & Reward Systems | Amygdala, Papez circuit, HPA axis, dopamine reward |
-| `references/08-cognition.md` | Cognitive Functions | Attention, decision-making, language, consciousness |
-| `references/09-neuroendocrine.md` | Neuroendocrine & Autonomic Nervous System | HPA axis, hypothalamus, autonomic regulation |
-| `references/10-neuroimmunology.md` | Neuroimmunology | BBB, glymphatic system, microglia, neuroinflammation |
-| `references/11-development.md` | Neural Development | Neurogenesis, axon guidance, synaptic pruning, cortex layering |
-| `references/12-neurodegeneration.md` | Neurodegenerative Diseases | AD, PD, HD, ALS, network disconnection model |
-| `references/13-psychiatry.md` | Psychiatric Disorders | Schizophrenia, depression, ASD, novel therapeutics |
-| `references/14-methods.md` | Research Methods | fMRI, PET, EEG/MEG, calcium imaging, Neuropixels, optogenetics, connectomics |
-| `references/15-ai-crossover.md` | Neuroscience-AI Crossover | Predictive coding, free energy principle, SNN, neuromorphic computing |
+1. **Identify the domain(s)** from the query (see Domain Map below)
+2. **Load only the relevant reference file(s)** from `references/`
+3. **Apply the appropriate reasoning principle** (see Core Principles)
+4. **For cross-domain questions**, load multiple files and integrate across scales
+
+### File Loading Strategy
+
+| Query Type | Files to Load | Example Query |
+|------------|--------------|---------------|
+| Single domain | 1 reference file | "Explain LTP mechanism" → `03-electrophysiology.md` |
+| Cross-domain | 2+ reference files | "AD affects memory how?" → `12-neurodegeneration.md` + `06-learning-memory.md` |
+| AI crossover | `15-ai-crossover.md` + domain file | "How does STDP inspire SNNs?" → `15-ai-crossover.md` + `03-electrophysiology.md` |
+| Methods question | `14-methods.md` | "Compare fMRI vs EEG" |
+| General overview | `01-overview.md` | "What is neuroscience?" |
+| Clinical reasoning | Disease file + relevant system file | "Parkinson tremor mechanism" → `12-neurodegeneration.md` + `05-motor.md` |
+
+## Domain Map
+
+| # | File | Domain | Trigger Keywords |
+|---|------|--------|-----------------|
+| 01 | `references/01-overview.md` | Neuroscience Overview & Core Paradigms | history, interdisciplinary, paradigms, organization |
+| 02 | `references/02-cellular.md` | Cellular & Molecular Basis | neuron, glia, synapse, neurotransmitter, ion channel, receptor |
+| 03 | `references/03-electrophysiology.md` | Electrophysiology & Signal Processing | action potential, Hodgkin-Huxley, LTP, LTD, STDP, BCM, patch clamp |
+| 04 | `references/04-sensory.md` | Sensory Systems & Perception | vision, retina, audition, cochlea, somatosensation, olfaction, multisensory |
+| 05 | `references/05-motor.md` | Motor Systems | motor cortex, cerebellum, basal ganglia, BCI, movement, coordination |
+| 06 | `references/06-learning-memory.md` | Learning & Memory | hippocampus, engram, consolidation, replay, working memory, forgetting |
+| 07 | `references/07-emotion-reward.md` | Emotion & Reward Systems | amygdala, fear, reward, dopamine, HPA axis, stress, motivation |
+| 08 | `references/08-cognition.md` | Cognitive Functions | attention, decision-making, language, consciousness, GNW, IIT, HOT |
+| 09 | `references/09-neuroendocrine.md` | Neuroendocrine & Autonomic Nervous System | hypothalamus, pituitary, autonomic, HPA axis, hormone |
+| 10 | `references/10-neuroimmunology.md` | Neuroimmunology | BBB, glymphatic, microglia, neuroinflammation, immune |
+| 11 | `references/11-development.md` | Neural Development | neurogenesis, axon guidance, synaptic pruning, cortex layering, critical period |
+| 12 | `references/12-neurodegeneration.md` | Neurodegenerative Diseases | Alzheimer, Parkinson, Huntington, ALS, dementia, neurodegeneration |
+| 13 | `references/13-psychiatry.md` | Psychiatric Disorders | schizophrenia, depression, bipolar, autism, ASD, ketamine, psychedelic |
+| 14 | `references/14-methods.md` | Research Methods | fMRI, PET, EEG, MEG, calcium imaging, Neuropixels, optogenetics, connectomics |
+| 15 | `references/15-ai-crossover.md` | Neuroscience-AI Crossover | predictive coding, free energy principle, SNN, neuromorphic, continual learning, active inference |
 
 ## Core Principles for Reasoning
 
 ### Multi-Scale Integration
 Always consider which organizational scale is relevant:
-- **Molecular** (nm, μs–ms): ion channels, receptors, second messengers
-- **Cellular/Synaptic** (μm, ms–min): action potentials, synaptic transmission, STDP
-- **Circuit** (mm, ms–hours): population coding, E/I balance, oscillations
-- **System** (cm, sec–days): functional connectivity, resting-state networks
-- **Cognitive/Behavioral** (whole brain, sec–years): prediction, attention, memory
-- **Computational** (cross-scale): free energy principle, Bayesian inference, reinforcement learning
+- **Molecular** (nm, μs–ms): ion channels, receptors, second messengers, gene expression
+- **Cellular/Synaptic** (μm, ms–min): action potentials, synaptic transmission, STDP, gliotransmission
+- **Circuit** (mm, ms–hours): population coding, E/I balance, oscillations, engrams
+- **System** (cm, sec–days): functional connectivity, resting-state networks, large-scale dynamics
+- **Cognitive/Behavioral** (whole brain, sec–years): prediction, attention, memory, decision-making
+- **Computational** (cross-scale): free energy principle, Bayesian inference, reinforcement learning, predictive coding
 
 ### Key Unifying Concepts
 - **Neuroplasticity**: the umbrella principle spanning all scales—from STDP (ms) to systems consolidation (years)
@@ -92,7 +124,7 @@ The brain consumes ~20W. Key efficiency strategies:
 |-----------|-------------------|---------------------|--------|-------------|-------|-----------------|
 | fMRI (BOLD) | ~2 mm | ~2 s | Blood oxygen (indirect) | Non-invasive | Whole brain | Functional localization, resting-state networks |
 | PET | ~4–6 mm | ~1 min | Tracer concentration | Non-invasive | Whole brain | Molecular imaging, AD pathology |
-| EEG | ~5–40 cm³ | ~1 ms | Scalp potential (direct) | Non-invasive | Whole brain | Epilepsy, sleep staging |
+| EEG | ~5–40 cm³ | ~1 ms | Scalp potential (direct) | Non-invasive | Whole brain | Epilepsy monitoring, sleep staging |
 | MEG | ~2–5 mm | <1 ms | Neural magnetic field (direct) | Non-invasive | Whole brain/cortex | Source localization, oscillation dynamics |
 | Two-photon Ca²⁺ imaging | ~1 μm | ~100 ms | Intracellular Ca²⁺ | Invasive | Local (~1 mm³) | Freely behaving animal neural coding |
 | GEVI (ASAP5) | ~1 μm | ~2 ms | Membrane potential (direct) | Invasive | Local | Fast dynamics, synaptic transmission |
@@ -117,3 +149,5 @@ This knowledge base emphasizes bidirectional neuroscience-AI inspiration:
 - For AI/neuroscience crossover questions, load `references/15-ai-crossover.md` plus the relevant domain file
 - When generating educational content, maintain the multi-scale perspective and cite specific mechanisms
 - For clinical reasoning, always consider the network disease model alongside molecular pathology
+- When comparing concepts across domains, use the reference tables in this file for quick lookup
+- Maintain scientific accuracy: distinguish established facts from hypotheses and emerging theories

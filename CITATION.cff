@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this knowledge base in your research or applications, please cite it as below."
+title: "Neuroscience Knowledge Base Skill"
+version: 1.0.0
+date-released: 2026-04-22
+authors:
+  - family-names: "Huang"
+    given-names: "Junny"
+repository-code: "https://github.com/JUNNYOfficial/Neuroscience-Knowledge-Base-Skill"
+license: MIT
+keywords:
+  - neuroscience
+  - neurobiology
+  - knowledge base
+  - AI skill
+  - brain science
+  - spiking neural networks
+  - neuromorphic computing
+  - predictive coding
+  - synaptic plasticity
+  - neurodegeneration
+  - psychiatry
+  - neuroimaging
+abstract: >
+  A comprehensive neuroscience domain knowledge base designed for AI agents and LLM training.
+  Covers 15 domains from molecular neuroscience to AI crossovers, with multi-scale integration,
+  cross-domain reference tables, and progressive disclosure for efficient context usage.
+references:
+  - type: book
+    authors:
+      - family-names: "Rao"
+        given-names: "Yi"
+    title: "Introduction to Neurobiology"
+    year: 2025
+    publisher: "Higher Education Press"
