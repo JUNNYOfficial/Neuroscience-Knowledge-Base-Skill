@@ -1,4 +1,4 @@
-# 1. Neuroscience Overview & Core Paradigms
+---\ntitle: Neuroscience Overview & Core Paradigms\ndescription: Neuroscience Overview & Core Paradigms knowledge base reference. Load when query involves neuroscience history, core paradigms, multi-scale organization, predictive coding, free energy principle, six branches, connectomics, brain networks.\nkeywords: [neuroscience history, core paradigms, multi-scale organization, predictive coding, free energy principle, six branches, connectomics, brain networks]\ncross_references:\n- `references/02-cellular.md`\n- `references/03-electrophysiology.md`\n- `references/08-cognition.md`\n- `references/15-ai-crossover.md`\n---\n\n# 1. Neuroscience Overview & Core Paradigms
 
 ## 1.1 Definition, Scope, and History
 

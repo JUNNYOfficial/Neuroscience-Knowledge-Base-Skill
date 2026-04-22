@@ -1,4 +1,4 @@
-# 3. Electrophysiology & Signal Processing
+---\ntitle: Electrophysiology & Signal Processing\ndescription: Electrophysiology & Signal Processing knowledge base reference. Load when query involves ion channel, membrane potential, Nernst equation, action potential, Hodgkin-Huxley, patch clamp, synaptic transmission, LTP, LTD, STDP, BCM, synaptic scaling, metaplasticity.\nkeywords: [ion channel, membrane potential, Nernst equation, action potential, Hodgkin-Huxley, patch clamp, synaptic transmission, LTP, LTD, STDP, BCM, synaptic scaling, metaplasticity]\ncross_references:\n- `references/02-cellular.md`\n- `references/06-learning-memory.md`\n- `references/15-ai-crossover.md`\n---\n\n# 3. Electrophysiology & Signal Processing
 
 ## 3.1 Ion Channels and Membrane Potential
 

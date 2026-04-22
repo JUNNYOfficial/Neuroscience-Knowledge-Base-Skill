@@ -1,4 +1,4 @@
-# 4. Sensory Systems & Perception
+---\ntitle: Sensory Systems & Perception\ndescription: Sensory Systems & Perception knowledge base reference. Load when query involves vision, retina, RGC, V1, audition, cochlea, tonotopy, somatosensation, pain, olfaction, piriform cortex, taste, multisensory integration, ipRGC.\nkeywords: [vision, retina, RGC, V1, audition, cochlea, tonotopy, somatosensation, pain, olfaction, piriform cortex, taste, multisensory integration, ipRGC]\ncross_references:\n- `references/05-motor.md`\n- `references/08-cognition.md`\n---\n\n# 4. Sensory Systems & Perception
 
 ## 4.1 Visual System
 

@@ -1,4 +1,4 @@
-# 5. Motor Systems
+---\ntitle: Motor Systems\ndescription: Motor Systems knowledge base reference. Load when query involves motor cortex, M1, SMA, PMd, PMv, cerebellum, basal ganglia, direct pathway, indirect pathway, Go/NoGo, BCI, internal model, Marr-Albus-Ito.\nkeywords: [motor cortex, M1, SMA, PMd, PMv, cerebellum, basal ganglia, direct pathway, indirect pathway, Go/NoGo, BCI, internal model, Marr-Albus-Ito]\ncross_references:\n- `references/04-sensory.md`\n- `references/06-learning-memory.md`\n- `references/12-neurodegeneration.md`\n---\n\n# 5. Motor Systems
 
 ## 5.1 Motor Cortex and Descending Pathways
 

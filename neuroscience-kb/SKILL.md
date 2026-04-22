@@ -40,11 +40,21 @@ When a neuroscience query arrives:
 | Methods question | `14-methods.md` | "Compare fMRI vs EEG" |
 | General overview | `01-overview.md` | "What is neuroscience?" |
 | Clinical reasoning | Disease file + relevant system file | "Parkinson tremor mechanism" → `12-neurodegeneration.md` + `05-motor.md` |
+| Quick lookup | `glossary.md` or `quickref.md` | "What is STDP?" or "NaV channel blockers?" |
+
+### Supporting Files
+
+| File | Purpose | When to Use |
+|------|---------|-------------|
+| `references/00-quick-start.md` | Navigation guide for agents | Orientation, first-time use |
+| `glossary.md` | Term definitions (A-Z) | Unknown term encountered |
+| `quickref.md` | Tables, constants, comparisons | Rapid lookup during reasoning |
 
 ## Domain Map
 
 | # | File | Domain | Trigger Keywords |
 |---|------|--------|-----------------|
+| 00 | `references/00-quick-start.md` | Quick Start Guide | navigation, how to use, getting started |
 | 01 | `references/01-overview.md` | Neuroscience Overview & Core Paradigms | history, interdisciplinary, paradigms, organization |
 | 02 | `references/02-cellular.md` | Cellular & Molecular Basis | neuron, glia, synapse, neurotransmitter, ion channel, receptor |
 | 03 | `references/03-electrophysiology.md` | Electrophysiology & Signal Processing | action potential, Hodgkin-Huxley, LTP, LTD, STDP, BCM, patch clamp |
@@ -151,3 +161,4 @@ This knowledge base emphasizes bidirectional neuroscience-AI inspiration:
 - For clinical reasoning, always consider the network disease model alongside molecular pathology
 - When comparing concepts across domains, use the reference tables in this file for quick lookup
 - Maintain scientific accuracy: distinguish established facts from hypotheses and emerging theories
+- Use `glossary.md` for term definitions and `quickref.md` for numerical constants and comparison tables

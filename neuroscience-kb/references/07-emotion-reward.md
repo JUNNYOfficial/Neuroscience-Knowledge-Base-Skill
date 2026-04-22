@@ -1,4 +1,4 @@
-# 7. Emotion & Reward Systems
+---\ntitle: Emotion & Reward Systems\ndescription: Emotion & Reward Systems knowledge base reference. Load when query involves amygdala, Papez circuit, limbic system, HPA axis, dopamine, reward prediction error, VTA, NAc, stress, fear, anxiety, motivation, wanting, liking.\nkeywords: [amygdala, Papez circuit, limbic system, HPA axis, dopamine, reward prediction error, VTA, NAc, stress, fear, anxiety, motivation, wanting, liking]\ncross_references:\n- `references/06-learning-memory.md`\n- `references/08-cognition.md`\n- `references/09-neuroendocrine.md`\n- `references/13-psychiatry.md`\n---\n\n# 7. Emotion & Reward Systems
 
 ## 7.1 Limbic System and Papez Circuit
 

@@ -1,4 +1,4 @@
-# 11. Neural Development
+---\ntitle: Neural Development\ndescription: Neural Development knowledge base reference. Load when query involves neurogenesis, neural tube, axon guidance, Netrin, Slit, Semaphorin, Ephrin, synaptic pruning, critical period, cortex layering, Reelin, migration, activity-dependent refinement.\nkeywords: [neurogenesis, neural tube, axon guidance, Netrin, Slit, Semaphorin, Ephrin, synaptic pruning, critical period, cortex layering, Reelin, migration, activity-dependent refinement]\ncross_references:\n- `references/02-cellular.md`\n- `references/06-learning-memory.md`\n- `references/13-psychiatry.md`\n---\n\n# 11. Neural Development
 
 ## 11.1 Neural Tube Formation and Patterning
 

@@ -1,4 +1,4 @@
-# 9. Neuroendocrine & Autonomic Nervous System
+---\ntitle: Neuroendocrine & Autonomic Nervous System\ndescription: Neuroendocrine & Autonomic Nervous System knowledge base reference. Load when query involves hypothalamus, pituitary, HPA axis, autonomic nervous system, sympathetic, parasympathetic, enteric, hormone, oxytocin, vasopressin, gut-brain axis.\nkeywords: [hypothalamus, pituitary, HPA axis, autonomic nervous system, sympathetic, parasympathetic, enteric, hormone, oxytocin, vasopressin, gut-brain axis]\ncross_references:\n- `references/07-emotion-reward.md`\n- `references/10-neuroimmunology.md`\n---\n\n# 9. Neuroendocrine & Autonomic Nervous System
 
 ## 9.1 Autonomic Nervous System
 

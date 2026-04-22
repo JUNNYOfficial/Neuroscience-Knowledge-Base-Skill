@@ -1,4 +1,4 @@
-# 10. Neuroimmunology
+---\ntitle: Neuroimmunology\ndescription: Neuroimmunology knowledge base reference. Load when query involves blood-brain barrier, BBB, glymphatic system, microglia, astrocyte, neuroinflammation, cytokine, complement, meningeal lymphatics, immune privilege.\nkeywords: [blood-brain barrier, BBB, glymphatic system, microglia, astrocyte, neuroinflammation, cytokine, complement, meningeal lymphatics, immune privilege]\ncross_references:\n- `references/02-cellular.md`\n- `references/09-neuroendocrine.md`\n- `references/12-neurodegeneration.md`\n---\n\n# 10. Neuroimmunology
 
 ## 10.1 CNS Immune Privilege
 

@@ -1,4 +1,4 @@
-# 2. Cellular & Molecular Basis
+---\ntitle: Cellular & Molecular Basis\ndescription: Cellular & Molecular Basis knowledge base reference. Load when query involves neuron structure, glia, astrocyte, oligodendrocyte, microglia, synapse, neurotransmitter, glutamate, GABA, dopamine, ion channel, SNARE, vesicle, receptor.\nkeywords: [neuron structure, glia, astrocyte, oligodendrocyte, microglia, synapse, neurotransmitter, glutamate, GABA, dopamine, ion channel, SNARE, vesicle, receptor]\ncross_references:\n- `references/03-electrophysiology.md`\n- `references/10-neuroimmunology.md`\n- `references/11-development.md`\n---\n\n# 2. Cellular & Molecular Basis
 
 ## 2.1 Neuron Structure and Function
 

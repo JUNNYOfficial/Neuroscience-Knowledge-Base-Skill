@@ -1,4 +1,4 @@
-# 8. Cognitive Functions
+---\ntitle: Cognitive Functions\ndescription: Cognitive Functions knowledge base reference. Load when query involves attention, executive function, decision-making, DDM, language, Broca, Wernicke, consciousness, GNW, IIT, HOT, working memory, default mode network.\nkeywords: [attention, executive function, decision-making, DDM, language, Broca, Wernicke, consciousness, GNW, IIT, HOT, working memory, default mode network]\ncross_references:\n- `references/01-overview.md`\n- `references/04-sensory.md`\n- `references/06-learning-memory.md`\n- `references/07-emotion-reward.md`\n- `references/15-ai-crossover.md`\n---\n\n# 8. Cognitive Functions
 
 ## 8.1 Executive Function and Attention
 

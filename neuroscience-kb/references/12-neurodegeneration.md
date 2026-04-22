@@ -1,4 +1,4 @@
-# 12. Neurodegenerative Diseases
+---\ntitle: Neurodegenerative Diseases\ndescription: Neurodegenerative Diseases knowledge base reference. Load when query involves Alzheimer, AD, amyloid, tau, Parkinson, PD, Lewy body, Huntington, HD, ALS, motor neuron, network disconnection, neuroinflammation, Lecanemab, Donanemab.\nkeywords: [Alzheimer, AD, amyloid, tau, Parkinson, PD, Lewy body, Huntington, HD, ALS, motor neuron, network disconnection, neuroinflammation, Lecanemab, Donanemab]\ncross_references:\n- `references/02-cellular.md`\n- `references/05-motor.md`\n- `references/06-learning-memory.md`\n- `references/10-neuroimmunology.md`\n- `references/13-psychiatry.md`\n---\n\n# 12. Neurodegenerative Diseases
 
 ## 12.1 Normal Brain Aging
 

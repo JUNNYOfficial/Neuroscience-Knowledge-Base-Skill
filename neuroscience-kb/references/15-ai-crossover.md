@@ -1,4 +1,4 @@
-# 15. Neuroscience-AI Crossover
+---\ntitle: Neuroscience-AI Crossover\ndescription: Neuroscience-AI Crossover knowledge base reference. Load when query involves predictive coding, free energy principle, active inference, STDP, SNN, spiking neural network, neuromorphic, continual learning, CLS, memory replay, e-prop, energy efficiency.\nkeywords: [predictive coding, free energy principle, active inference, STDP, SNN, spiking neural network, neuromorphic, continual learning, CLS, memory replay, e-prop, energy efficiency]\ncross_references:\n- `references/01-overview.md`\n- `references/03-electrophysiology.md`\n- `references/06-learning-memory.md`\n- `references/08-cognition.md`\n---\n\n# 15. Neuroscience-AI Crossover
 
 ## 15.1 Predictive Coding and Deep Learning
 

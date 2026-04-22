@@ -1,4 +1,4 @@
-# 14. Neuroscience Research Methods
+---\ntitle: Neuroscience Research Methods\ndescription: Neuroscience Research Methods knowledge base reference. Load when query involves fMRI, BOLD, PET, EEG, MEG, calcium imaging, two-photon, Neuropixels, optogenetics, chemogenetics, DREADD, connectomics, MICrONS, scRNA-seq, miniscope.\nkeywords: [fMRI, BOLD, PET, EEG, MEG, calcium imaging, two-photon, Neuropixels, optogenetics, chemogenetics, DREADD, connectomics, MICrONS, scRNA-seq, miniscope]\ncross_references:\n- All domain reference files\n---\n\n# 14. Neuroscience Research Methods
 
 ## 14.1 Animal Models
 

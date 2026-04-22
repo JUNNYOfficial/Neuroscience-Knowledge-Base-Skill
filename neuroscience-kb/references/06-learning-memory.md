@@ -1,4 +1,4 @@
-# 6. Learning & Memory
+---\ntitle: Learning & Memory\ndescription: Learning & Memory knowledge base reference. Load when query involves hippocampus, CA1, CA3, dentate gyrus, place cells, grid cells, engram, consolidation, replay, SWR, working memory, LTP, LTD, BTSP, fear conditioning, habit.\nkeywords: [hippocampus, CA1, CA3, dentate gyrus, place cells, grid cells, engram, consolidation, replay, SWR, working memory, LTP, LTD, BTSP, fear conditioning, habit]\ncross_references:\n- `references/03-electrophysiology.md`\n- `references/05-motor.md`\n- `references/07-emotion-reward.md`\n- `references/08-cognition.md`\n- `references/12-neurodegeneration.md`\n---\n\n# 6. Learning & Memory
 
 ## 6.1 Memory System Classification
 

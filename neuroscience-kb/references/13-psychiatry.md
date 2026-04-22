@@ -1,4 +1,4 @@
-# 13. Psychiatric Disorders
+---\ntitle: Psychiatric Disorders\ndescription: Psychiatric Disorders knowledge base reference. Load when query involves schizophrenia, dopamine hypothesis, depression, ketamine, antidepressant, ASD, autism, E/I balance, psychedelic, psilocybin, MDMA, PTSD, bipolar, OCD.\nkeywords: [schizophrenia, dopamine hypothesis, depression, ketamine, antidepressant, ASD, autism, E/I balance, psychedelic, psilocybin, MDMA, PTSD, bipolar, OCD]\ncross_references:\n- `references/07-emotion-reward.md`\n- `references/08-cognition.md`\n- `references/11-development.md`\n- `references/12-neurodegeneration.md`\n---\n\n# 13. Psychiatric Disorders
 
 ## 13.1 Schizophrenia
 
