@@ -1,0 +1,119 @@
+---
+name: neuroscience-kb
+description: Comprehensive neuroscience domain knowledge base for AI agents and LLM training. Use when the user asks about neuroscience, neurobiology, brain science, neural mechanisms, cognitive neuroscience, neurodegenerative diseases, mental disorders, neuroimaging, synaptic plasticity, neural development, or any topic related to the nervous system. Also use when the user needs to generate, analyze, or reason about neuroscience content, write neuroscience papers, design neuroscience experiments, or compare neuroscientific concepts. Covers molecular to systems neuroscience, computational neuroscience, clinical applications, and research methods.
+---
+
+# Neuroscience Knowledge Base
+
+A structured, multi-scale knowledge base for neuroscience reasoning and content generation.
+
+## Knowledge Organization
+
+Content is organized by 15 domains in `references/`. Load only the files relevant to the current query.
+
+| File | Domain | When to Load |
+|------|--------|-------------|
+| `references/01-overview.md` | Neuroscience Overview & Core Paradigms | General introductions, history, interdisciplinary scope |
+| `references/02-cellular.md` | Cellular & Molecular Basis | Neurons, glia, synapses, neurotransmitters, ion channels |
+| `references/03-electrophysiology.md` | Electrophysiology & Signal Processing | Action potentials, Hodgkin-Huxley, LTP/LTD, STDP |
+| `references/04-sensory.md` | Sensory Systems & Perception | Vision, audition, somatosensation, multisensory integration |
+| `references/05-motor.md` | Motor Systems | Motor cortex, cerebellum, basal ganglia, BCI |
+| `references/06-learning-memory.md` | Learning & Memory | Hippocampus, engrams, consolidation, working memory |
+| `references/07-emotion-reward.md` | Emotion & Reward Systems | Amygdala, Papez circuit, HPA axis, dopamine reward |
+| `references/08-cognition.md` | Cognitive Functions | Attention, decision-making, language, consciousness |
+| `references/09-neuroendocrine.md` | Neuroendocrine & Autonomic Nervous System | HPA axis, hypothalamus, autonomic regulation |
+| `references/10-neuroimmunology.md` | Neuroimmunology | BBB, glymphatic system, microglia, neuroinflammation |
+| `references/11-development.md` | Neural Development | Neurogenesis, axon guidance, synaptic pruning, cortex layering |
+| `references/12-neurodegeneration.md` | Neurodegenerative Diseases | AD, PD, HD, ALS, network disconnection model |
+| `references/13-psychiatry.md` | Psychiatric Disorders | Schizophrenia, depression, ASD, novel therapeutics |
+| `references/14-methods.md` | Research Methods | fMRI, PET, EEG/MEG, calcium imaging, Neuropixels, optogenetics, connectomics |
+| `references/15-ai-crossover.md` | Neuroscience-AI Crossover | Predictive coding, free energy principle, SNN, neuromorphic computing |
+
+## Core Principles for Reasoning
+
+### Multi-Scale Integration
+Always consider which organizational scale is relevant:
+- **Molecular** (nm, μs–ms): ion channels, receptors, second messengers
+- **Cellular/Synaptic** (μm, ms–min): action potentials, synaptic transmission, STDP
+- **Circuit** (mm, ms–hours): population coding, E/I balance, oscillations
+- **System** (cm, sec–days): functional connectivity, resting-state networks
+- **Cognitive/Behavioral** (whole brain, sec–years): prediction, attention, memory
+- **Computational** (cross-scale): free energy principle, Bayesian inference, reinforcement learning
+
+### Key Unifying Concepts
+- **Neuroplasticity**: the umbrella principle spanning all scales—from STDP (ms) to systems consolidation (years)
+- **E/I Balance**: excitation/inhibition balance is a core circuit parameter; imbalance underlies epilepsy, ASD, schizophrenia
+- **Predictive Coding**: the brain as a hierarchical inference machine; perception = minimizing prediction error
+- **Network Disease Model**: brain diseases are increasingly understood as network disconnections, not local lesions
+
+### Energy Efficiency
+The brain consumes ~20W. Key efficiency strategies:
+- Event-driven signaling (spikes, not continuous)
+- Sparse coding (<5% neurons active simultaneously)
+- Local learning rules (e.g., e-prop)
+- Predictive coding (minimize redundant computation)
+
+## Cross-Domain Reference Tables
+
+### Major Neurotransmitter Systems
+
+| Transmitter | Receptor Types | Key Subtypes | Mechanism | Primary Function | Related Disorders |
+|-------------|---------------|--------------|-----------|------------------|-------------------|
+| Glutamate | Ionotropic | NMDA, AMPA, Kainate | Ligand+voltage gated; Ca²⁺/Na⁺ influx | Plasticity, coincidence detection, LTP/LTD | Stroke, AD, schizophrenia |
+| GABA | Ionotropic/Metabotropic | GABA_A (Cl⁻), GABA_B (Gi/o) | Cl⁻ channel / K⁺ channel | Fast/slow inhibition | Epilepsy, anxiety, insomnia |
+| Dopamine | Metabotropic | D1-like (D1/D5), D2-like (D2/D3/D4) | Gs/Gi protein, cAMP modulation | Reward learning, motor control | Parkinson's, addiction, schizophrenia |
+| Serotonin | Ionotropic/Metabotropic | 5-HT₃ (ionotropic), 5-HT₁,₂,₄₋₇ | Ligand-gated cation / GPCR | Mood, sleep, appetite, pain | Depression, anxiety |
+| Acetylcholine | Ionotropic/Metabotropic | nAChR, mAChR (M1–M5) | Cation channel / Gq/Gi | Attention, learning, autonomic regulation | Myasthenia gravis, AD |
+| Norepinephrine | Metabotropic | α₁, α₂, β₁₋₃ | Gq/Gi/Gs protein | Arousal, attention, stress response | Depression, ADHD |
+
+### Major Glial Cell Types
+
+| Type | Origin | CNS % | Core Function | Key Markers | Plasticity | Related Diseases |
+|------|--------|-------|---------------|-------------|------------|------------------|
+| Astrocyte | Neuroepithelium | 20–50% | Glutamate uptake, gliotransmission, metabolic support, K⁺ buffering | GFAP, EAAT1/2, Cx43, GS, Kir4.1 | Process remodeling, reactive proliferation | Epilepsy, AD, ALS |
+| Oligodendrocyte | Neuroepithelium | 20–25% | Myelination, axonal metabolic support (lactate shuttle) | MBP, MOG, CNPase, MCT1 | Activity-dependent myelination | Multiple sclerosis, white matter lesions |
+| Microglia | Yolk sac macrophages | 5–15% | Immune surveillance, synaptic pruning, phagocytosis | CX3CR1, Iba1, CD11b, P2Y12, TREM2 | Morphological transformation, gene expression changes | AD, autism, schizophrenia, PD |
+| OPC/NG2 | Neuroepithelium | ~5–8% | Oligodendrocyte precursor, receives synaptic input | NG2, PDGFRα, Olig2 | Continuous proliferation, activity-dependent differentiation | Multiple sclerosis, CP, AD |
+
+### Memory Systems
+
+| Memory Type | Primary Structure | Key Mechanism | Plasticity Form |
+|-------------|-------------------|---------------|-----------------|
+| Episodic | Hippocampus (CA1/CA3/DG), entorhinal cortex | Place cells, grid cells, SWR replay | LTP/LTD, pattern separation/completion |
+| Semantic | Hippocampus (encoding) → neocortex (storage) | CREB-mediated protein synthesis, systems consolidation | Synaptic consolidation → systems consolidation |
+| Procedural | Basal ganglia, cerebellum, motor cortex | Dopamine-modulated striatal plasticity | Incremental learning, skill automation |
+| Fear | Amygdala (BLA/CeA), hippocampus (context) | CRF⁺ neurons, fear/extinction engram competition | LTP, engram transformation |
+| Working | dlPFC, parietal cortex | Delay cell persistent activity, recurrent excitation | Persistent firing, synaptic short-term plasticity |
+| Habit | Dorsolateral striatum | Direct/indirect pathway balance | Synaptic remodeling (automation) |
+
+### Neuroscience Research Methods Comparison
+
+| Technique | Spatial Resolution | Temporal Resolution | Target | Invasiveness | Scale | Key Application |
+|-----------|-------------------|---------------------|--------|-------------|-------|-----------------|
+| fMRI (BOLD) | ~2 mm | ~2 s | Blood oxygen (indirect) | Non-invasive | Whole brain | Functional localization, resting-state networks |
+| PET | ~4–6 mm | ~1 min | Tracer concentration | Non-invasive | Whole brain | Molecular imaging, AD pathology |
+| EEG | ~5–40 cm³ | ~1 ms | Scalp potential (direct) | Non-invasive | Whole brain | Epilepsy, sleep staging |
+| MEG | ~2–5 mm | <1 ms | Neural magnetic field (direct) | Non-invasive | Whole brain/cortex | Source localization, oscillation dynamics |
+| Two-photon Ca²⁺ imaging | ~1 μm | ~100 ms | Intracellular Ca²⁺ | Invasive | Local (~1 mm³) | Freely behaving animal neural coding |
+| GEVI (ASAP5) | ~1 μm | ~2 ms | Membrane potential (direct) | Invasive | Local | Fast dynamics, synaptic transmission |
+| Neuropixels 2.0 | ~20 μm | ~30 μs | Action potential (direct) | Invasive | Cross-brain regions | Large-scale population recording |
+| DTI | ~1–2 mm | N/A | Water diffusion anisotropy | Non-invasive | Whole brain white matter | Structural connectome |
+| EM Connectomics | ~5 nm | N/A | Synaptic ultrastructure | Invasive (ex vivo) | Local (mm³) | Synapse-resolution reconstruction |
+
+## Neuroscience-AI Crossover Insights
+
+This knowledge base emphasizes bidirectional neuroscience-AI inspiration:
+
+1. **Predictive Coding → Deep Learning**: Hierarchical prediction-error minimization inspires PCNs that outperform feedforward CNNs
+2. **STDP → Spiking Neural Networks**: Temporal causality learning rules enable event-driven, energy-efficient computation
+3. **Complementary Learning Systems → Continual Learning**: Hippocampus-neocortex interaction inspires memory replay and generative replay in AI
+4. **Free Energy Principle → Active Inference**: Closed-loop perception-action cycles contrast with open-loop LLM input→output architectures
+5. **Neuromorphic Computing**: Brain-inspired hardware (spiking, event-driven, ~20W vs. MW-scale AI) represents a fundamental efficiency gap
+
+## Usage Guidelines
+
+- Load only the reference files relevant to the specific query domain
+- For cross-domain questions (e.g., "How does Alzheimer's affect memory networks?"), load both `references/12-neurodegeneration.md` and `references/06-learning-memory.md`
+- For AI/neuroscience crossover questions, load `references/15-ai-crossover.md` plus the relevant domain file
+- When generating educational content, maintain the multi-scale perspective and cite specific mechanisms
+- For clinical reasoning, always consider the network disease model alongside molecular pathology
